@@ -1,5 +1,5 @@
 # Static binary on a distroless base: no shell, no package manager, non-root user.
-FROM golang:1.25 AS build
+FROM golang:1.27 AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
